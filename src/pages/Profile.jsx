@@ -5,13 +5,15 @@ function UserProfile({ avatar, username, email, isVerified }) {
         <div className={styles.user}>
       <div className="user-profile">
         <img className={styles.imgs} src={avatar} alt={username} />
-        <h3>{username}</h3>
-        <p className="email">{email} </p>
+        <div className={styles.username}>
+           <h3>{username}</h3>
         {isVerified ? (
-          <button>✅</button>
+          <p>✅</p>
         ) : (
-          <p style={{ color: "red" }}>Не подтвержден</p>
-        )}
+          <p style={{ color: "red" }}>(Не подтвержден)</p>
+        )}  </div>
+        <p className="email">{email} </p>
+        
       </div>
       </div>
     );
