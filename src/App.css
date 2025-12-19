@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.users{
+  width: 1900px;
+  margin: 0 auto;
+  padding-top:40px;
+  align-items: center;
+  display: flex;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  gap: 50px;
+}
+
+.hh{
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  width: 1900px;
+  margin: 0 auto;
+  color: white;
+  font-size: 26px;
+  padding-top: 100px;
+}

@@ -1,0 +1,15 @@
+.user{
+    width: 160px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    color: white;
+    border-radius: 20px;
+}
+.imgs{
+    width: 80px;
+    border-radius: 100px;
+}
